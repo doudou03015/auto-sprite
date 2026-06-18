@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build and release artifacts
+build/
+dist/
+*.exe
+*.rar
+*.zip
+*.7z
+
+# Runtime state
+logs/
+screenshots/
+config/app_config.json
+scripts/*.json
+
+# Generated document exports
+README.docx
+说明书.docx
+
+# Local assistant/editor state
+.claude/
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
