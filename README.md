@@ -79,7 +79,7 @@ python -m pip install -r requirements-dev.txt
 
 ```text
 dist\精灵\精灵.exe
-dist\auto-sprite-v1.0.0-windows.zip
+dist\auto-sprite-1.0.0-windows.zip
 ```
 
 `dist/` 和 ZIP/EXE 属于发布产物，不提交到 GitHub Code 页面；正式发布时上传到 GitHub Releases。
@@ -89,7 +89,7 @@ dist\auto-sprite-v1.0.0-windows.zip
 普通用户不需要安装 Python。请在 Releases 页面下载：
 
 ```text
-auto-sprite-v1.0.0-windows.zip
+auto-sprite-1.0.0-windows.zip
 ```
 
 解压整个 ZIP 文件后，双击：

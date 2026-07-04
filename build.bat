@@ -5,7 +5,7 @@ cd /d "%~dp0"
 
 set "APP_NAME=精灵"
 set "VERSION=1.0.0"
-set "ZIP_NAME=auto-sprite-v%VERSION%-windows.zip"
+set "ZIP_NAME=auto-sprite-%VERSION%-windows.zip"
 
 echo.
 echo ===================================
