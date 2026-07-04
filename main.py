@@ -224,7 +224,7 @@ def main():
     # 创建并显示主窗口
     from ui.main_window import MainWindow
     window = MainWindow(config_path=config_path)
-    window.show()
+    window.showMaximized()
 
     sys.exit(app.exec())
 
